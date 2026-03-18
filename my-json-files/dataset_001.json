@@ -1,0 +1,57 @@
+[
+  {
+    "id": "usr_0501",
+    "fullName": "Aisha Bello",
+    "email": "aisha.bello@example.com",
+    "phone": "+2348012345678",
+    "country": "Nigeria",
+    "role": "user",
+    "paymentProvider": "paystack",
+    "isActive": true,
+    "createdAt": "2025-01-10T09:15:32Z"
+  },
+  {
+    "id": "usr_002",
+    "fullName": "Daniel Thompson",
+    "email": "daniel.thompson@example.com",
+    "phone": "+14155552671",
+    "country": "United States",
+    "role": "user",
+    "paymentProvider": "stripe",
+    "isActive": true,
+    "createdAt": "2025-01-11T14:42:10Z"
+  },
+  {
+    "id": "usr_003",
+    "fullName": "Chiamaka Okorie",
+    "email": "chiamaka.okorie@example.com",
+    "phone": "+2348098765432",
+    "country": "Nigeria",
+    "role": "expert",
+    "paymentProvider": "paystack",
+    "isActive": true,
+    "createdAt": "2025-01-12T08:01:55Z"
+  },
+  {
+    "id": "usr_004",
+    "fullName": "Luis Fernández",
+    "email": "luis.fernandez@example.com",
+    "phone": "+34911222333",
+    "country": "Spain",
+    "role": "user",
+    "paymentProvider": "stripe",
+    "isActive": false,
+    "createdAt": "2025-01-13T19:27:44Z"
+  },
+  {
+    "id": "usr_005",
+    "fullName": "",
+    "email": "invalid-email-format",
+    "phone": "12345",
+    "country": "Unknown",
+    "role": "user",
+    "paymentProvider": null,
+    "isActive": false,
+    "createdAt": "2025-01-14T00:00:00Z"
+  }
+]
